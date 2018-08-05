@@ -1,2 +1,2 @@
-[https://github.com/2018shiji/hello-java/blob/a-new-branch/xml%E9%85%8D%E7%BD%AE%20%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE%20java%E9%85%8D%E7%BD%AE](https://github.com/2018shiji/hello-java/blob/a-new-branch/xml%E9%85%8D%E7%BD%AE%20%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE%20java%E9%85%8D%E7%BD%AE)
+[mvc配置文件](https://github.com/2018shiji/hello-java/blob/a-new-branch/xml%E9%85%8D%E7%BD%AE%20%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE%20java%E9%85%8D%E7%BD%AE)
 使用wiki页面实现文件路径跳转，此时要跳转的页面对应内容为spring mvc的配置文件：
